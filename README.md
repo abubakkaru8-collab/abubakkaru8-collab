@@ -104,7 +104,7 @@ Here are some of my practical data analytics projects.
 - 
   
 
-[📂 View Repository](https://github.com/abubakkaru8-collab/Advanced-Sales-Analysis)
+[📂 View Repository](https://github.com/abubakkaru8-collab/Beverage-Sales-Analytics)
 
 
 
