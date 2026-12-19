@@ -1,16 +1,185 @@
 ## Hi there 👋
+<!-- =====================================================
+     ABU BAKKAR OSMAN | PREMIUM DATA ANALYST PROFILE
+     GitHub Username: abubakkaru8-collab
+====================================================== -->
 
-<!--
-**abubakkaru8-collab/abubakkaru8-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:2563EB&height=200&section=header&text=ABU%20BAKKAR%20OSMAN&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=DATA%20ANALYST%20%7C%20BUSINESS%20INTELLIGENCE&descAlignY=60&descSize=15" width="100%"/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Aspiring+Data+Analyst;Excel+%7C+Power+BI+%7C+SQL;Business+Intelligence+Enthusiast;Turning+Data+Into+Insights" />
+
+<br/>
+
+<a href="mailto:abubakkaru8@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-Contact_Me-2563EB?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://github.com/abubakkaru7">
+<img src="https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=abubakkaru7&label=PROFILE+VIEWS&color=2563EB&style=for-the-badge"/>
+
+</div>
+
+---
+
+## 👨‍💻 ABOUT ME
+
+Hello! I'm **Abu Bakkar Osman**, an aspiring Data Analyst passionate about data analytics, business intelligence, and data-driven decision-making.
+
+I enjoy exploring datasets, identifying meaningful patterns, and transforming raw data into actionable business insights.
+
+My goal is to develop strong analytical skills through practical projects and continuous learning.
+
+- 📊 Interested in Data Analytics & Business Intelligence.
+- 📈 Working with Microsoft Excel and Power BI.
+- 🗄️ Developing SQL skills for data analysis.
+- 💡 Interested in data visualization and business reporting.
+- 🚀 Building practical projects to strengthen my portfolio.
+- 🎯 Focused on continuous learning and professional development.
+
+---
+
+## 🛠️ TECHNICAL SKILLS
+
+### Data Analysis & Visualization
+
+<div align="left">
+
+<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+
+</div>
+
+### Analytical Competencies
+
+| Area | Skills |
+|---|---|
+| Data Analysis | Data Cleaning, Data Analysis |
+| Excel | Formulas, Pivot Tables, Dashboards |
+| Power BI | Power Query, DAX, Data Visualization |
+| SQL | Querying, Filtering, Aggregation |
+| Reporting | KPI Analysis, Business Reporting |
+| Visualization | Charts, Interactive Dashboards |
+
+---
+
+## 🚀 FEATURED PROJECTS
+
+Here are some of my practical data analytics projects.
+
+<!-- Add your actual repository links below -->
+
+### 📊 01. Advanced Sales Data Analysis
+
+**Tools:** Microsoft Excel
+
+- Sales performance analysis.
+- Revenue and profit analysis.
+- KPI tracking.
+- Interactive Excel dashboard.
+
+[📂 View Repository](YOUR_EXCEL_PROJECT_LINK)
+
+---
+
+### 📈 02. Power BI Data Analytics
+
+**Tools:** Microsoft Power BI
+
+- Data transformation and cleaning.
+- DAX calculations.
+- Interactive dashboard development.
+- Business performance analysis.
+
+[📂 View Repository](YOUR_POWERBI_PROJECT_LINK)
+
+---
+
+### 🗄️ 03. SQL Data Analysis
+
+**Tools:** SQL
+
+- Data exploration.
+- Business-oriented SQL queries.
+- Data aggregation and filtering.
+- Analytical insights.
+
+[📂 View Repository](YOUR_SQL_PROJECT_LINK)
+
+---
+
+### ➕ Explore More Projects
+
+👉 [View All My Repositories](https://github.com/abubakkaru8-collab?tab=repositories)
+
+---
+
+## 📊 GITHUB ANALYTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=abubakkaru8-collab&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=abubakkaru7&theme=tokyonight&hide_border=true"/>
+
+<br/><br/>
+
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abubakkaru8-collab&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+## 🎯 CURRENTLY LEARNING
+
+- Advanced Microsoft Excel
+- SQL for Data Analytics
+- Power BI Dashboard Development
+- DAX & Data Modeling
+- Business Intelligence
+- AI-Driven Data Analytics
+
+---
+
+## 📁 PORTFOLIO & RESOURCES
+
+<div align="center">
+
+<a href="https://github.com/abubakkaru8-collab?tab=repositories">
+<img src="https://img.shields.io/badge/ALL_PROJECTS-Explore-2563EB?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://www.linkedin.com/in/abu-bakkar-osman-77a7a8299?utm_source=share_via&utm_content=profile&utm_medium=member_android">
+<img src="https://img.shields.io/badge/PROFESSIONAL_PROFILE-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:abubakkaru8@gmail.com">
+<img src="https://img.shields.io/badge/CONTACT-Email-D14836?style=for-the-badge&logo=gmail"/>
+</a>
+
+</div>
+
+---
+
+## 🤝 LET'S CONNECT
+
+I'm interested in connecting with data professionals, learning from the community, and exploring opportunities in Data Analytics and Business Intelligence.
+
+Feel free to explore my repositories and connect with me.
+
+<div align="center">
+
+### "Turning Data Into Insights, and Insights Into Decisions."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:1D4ED8,100:0F172A&height=120&section=footer" width="100%"/>
+
+</div>
