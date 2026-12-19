@@ -78,16 +78,16 @@ Here are some of my practical data analytics projects.
 
 <!-- Add your actual repository links below -->
 
-### 📊 01. Advanced Sales Data Analysis
+### 📊 01. Microsoft Excel
 
-**Tools:** Microsoft Excel
+**Projcet name:** Advance_Sales_Analysis
 
 - Sales performance analysis.
 - Revenue and profit analysis.
 - KPI tracking.
 - Interactive Excel dashboard.
 
-[📂 View Repository](YOUR_EXCEL_PROJECT_LINK)
+[📂 View Repository](https://github.com/abubakkaru8-collab/Advanced-Sales-Analysis)
 
 ---
 
