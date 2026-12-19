@@ -81,6 +81,7 @@ Here are some of my practical data analytics projects.
 ### 📊 01. Microsoft Excel
 
 **Projcet name:** Advance_Sales_Analysis
+**Tools:** Microsoft Excel
 
 - Sales performance analysis.
 - Revenue and profit analysis.
@@ -88,6 +89,25 @@ Here are some of my practical data analytics projects.
 - Interactive Excel dashboard.
 
 [📂 View Repository](https://github.com/abubakkaru8-collab/Advanced-Sales-Analysis)
+
+**Projcet name:** Beverage_Sales_Performance_Analysis
+**Tools:** Microsoft Excel
+
+- Beverage sales performance analysis.
+- Regional and state-wise sales analysis.
+- Brand performance analysis.
+- Revenue and profit analysis.
+- Monthly sales trend analysis.
+- KPI tracking and monitoring.
+- Interactive Excel dashboard development.
+ 
+- 
+  
+
+[📂 View Repository](https://github.com/abubakkaru8-collab/Advanced-Sales-Analysis)
+
+
+
 
 ---
 
