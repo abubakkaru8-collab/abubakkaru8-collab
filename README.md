@@ -111,16 +111,22 @@ Here are some of my practical data analytics projects.
 
 ---
 
-### 📈 02. Power BI Data Analytics
+### 📈 02. Power BI 
 
-**Tools:** Microsoft Power BI
+**Project:** Beverage Sales & HR Analytics
 
-- Data transformation and cleaning.
-- DAX calculations.
-- Interactive dashboard development.
-- Business performance analysis.
+**Tools:** Microsoft Power BI, DAX, Power Query
 
-[📂 View Repository](YOUR_POWERBI_PROJECT_LINK)
+- Data transformation and cleaning using Power Query.
+- Data modeling and relationship management.
+- DAX calculations and KPI development.
+- Interactive Beverage Sales Performance Dashboard.
+- HR Analytics Dashboard for employee insights.
+- Revenue, profit and sales trend analysis.
+- Employee attrition and salary trend analysis.
+- Business performance analysis and data-driven insights.
+
+[📂 View Repository](https://github.com/abubakkaru8-collab/Advanced-Sales-Analysis)
 
 ---
 
