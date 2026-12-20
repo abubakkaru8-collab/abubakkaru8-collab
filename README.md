@@ -78,9 +78,9 @@ Here are some of my practical data analytics projects.
 
 <!-- Add your actual repository links below -->
 
-### 📊 01. Microsoft Excel
+### 📊 01. Microsoft Excel Data Analysis
 
-**Projcet name:** Advance_Sales_Analysis
+**Projcet:** Advance_Sales_Analysis
 **Tools:** Microsoft Excel
 
 - Sales performance analysis.
@@ -90,7 +90,7 @@ Here are some of my practical data analytics projects.
 
 [📂 View Repository](https://github.com/abubakkaru8-collab/Advanced-Sales-Analysis)
 
-**Projcet name:** Beverage_Sales_Performance_Analysis
+**Projcet:** Beverage_Sales_Performance_Analysis
 **Tools:** Microsoft Excel
 
 - Beverage sales performance analysis.
@@ -111,7 +111,7 @@ Here are some of my practical data analytics projects.
 
 ---
 
-### 📈 02. Power BI 
+### 📈 02. Power BI Data Analysis
 
 **Project:** Beverage Sales & HR Analytics
 
@@ -127,6 +127,24 @@ Here are some of my practical data analytics projects.
 - Business performance analysis and data-driven insights.
 
 [📂 View Repository](https://github.com/abubakkaru8-collab/Advanced-Sales-Analysis)
+
+
+**Project:** AI-Powered Sales Performance Analysis
+
+**Tools:** Microsoft Power BI, DAX, Power Query, Data Modeling
+
+- Sales dataset analysis using Power BI.
+- Data modeling with SalesData and Calendar tables.
+- DAX calculations and KPI development.
+- Interactive Sales Performance Dashboard.
+- Monthly sales trend analysis with Anomaly Detection.
+- Sales category and regional performance analysis.
+- Key Influencers for identifying factors affecting sales.
+- Smart Narrative for automated business insights.
+- Decomposition Tree for detailed sales breakdown.
+- Data-driven business insights and performance reporting.
+
+[📂 View Repository](https://github.com/abubakkaru8-collab/AI-Powered-Sales-Performance-Analysis)
 
 ---
 
