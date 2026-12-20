@@ -150,14 +150,18 @@ Here are some of my practical data analytics projects.
 
 ### 🗄️ 03. SQL Data Analysis
 
-**Tools:** SQL
+**Project:** SQL-Data-Analysis
+**Tools:** MySQL | MySQL Workbench
 
-- Data exploration.
-- Business-oriented SQL queries.
-- Data aggregation and filtering.
-- Analytical insights.
+- Data exploration and analysis using MySQL.
+- Sales performance analysis across 4 regions.
+- Product-wise and category-wise sales analysis.
+- Data aggregation, filtering, sorting, and grouping.
+- SQL JOINs for combining multiple tables.
+- Business insights to identify top-performing products and regions.
+- Sales performance reporting using SQL queries.
 
-[📂 View Repository](YOUR_SQL_PROJECT_LINK)
+[📂 View Repository](https://github.com/abubakkaru8-collab/SQL-Data-Analysis-Portfolio-Project)
 
 ---
 
